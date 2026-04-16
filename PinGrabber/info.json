@@ -1,0 +1,11 @@
+{
+    "$schema": "https://raw.githubusercontent.com/Chatterino/chatterino2/master/docs/plugin-info.schema.json",
+    "name": "Pin Grabber",
+    "description": "Fetches the latest pinned message from Twitch.",
+    "authors": ["B_X_N_E"],
+    "version": "5.3.0",
+    "license": "MIT",
+    "permissions": [
+        { "type": "Network" }
+    ]
+}
