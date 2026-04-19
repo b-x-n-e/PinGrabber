@@ -1,14 +1,48 @@
 # PinGrabber
 
-An extension for Chatterino.
+A [Chatterino](https://chatterino.com/) extension that lets you instantly retrieve the currently pinned message in any Twitch chat — complete with the original timestamp of when the message was first pinned, converted to your local time zone.
+
+---
 
 ## Requirements
-- Chatterino version 2.5.5+ or any fork based off 2.5.5+
+
+- **Chatterino 2.5.5+** or any fork based on version 2.5.5+
+
+---
+
+## Installation
+
+1. Download `PinGrabber.zip` from the [Releases](../../releases) page.
+2. Open Chatterino and go to **Settings → Plugins**.
+3. Click **Install Plugin** and select the downloaded `.zip` file.
+4. Reload Chatterino if prompted.
+
+---
 
 ## Commands
 
-- `/pin` - Grabs the currently pinned message and displays it in chat along with its original timestamp, converted to your local time zone.
-- `/pintimer <time>` - Automatically sends the pinned message in chat at a specified regular interval (e.g., `/pintimer 3m` to send it every 3 minutes).
+### `/pin`
 
-## Installation / Usage
-Download the `PinGrabber.zip` file or use the source code provided in the repository.
+Grabs the currently pinned message in the channel and posts it in chat, along with the exact time it was originally pinned — displayed in **your local time zone**.
+
+> Example output: `[pinned at 9:32 PM] StreamerName: Check out my new merch drop!`
+
+---
+
+### `/pintimer <interval>`
+
+Automatically re-posts the pinned message in chat at a regular interval you specify. Useful for keeping important announcements visible throughout a stream.
+
+| Argument | Description |
+|---|---|
+| `<interval>` | How often to send the pin (e.g. `3m` = every 3 minutes) |
+
+> **Example:** `/pintimer 3m` — sends the pinned message to chat every 3 minutes.
+
+To stop the timer, use `/pintimer stop` or close the tab.
+
+---
+
+## License
+
+MIT
