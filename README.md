@@ -14,7 +14,7 @@ A [Chatterino](https://chatterino.com/) extension that lets you instantly retrie
 
 1. Download `PinGrabber.zip` from the [Releases](../../releases) page.
 2. Open Chatterino and go to **Settings → Plugins**.
-3. Click **Install Plugin** and select the downloaded `.zip` file.
+3. Click the **Plugin Directory**  hyperlink, open the folder directory and extract the downloaded `.zip` file there.
 4. Reload Chatterino if prompted.
 
 ---
