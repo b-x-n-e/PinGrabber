@@ -39,7 +39,7 @@ Automatically re-posts the pinned message in chat at a regular interval you spec
 
 > **Example:** `/pintimer 3m` — sends the pinned message to chat every 3 minutes.
 
-To stop the timer, use `/pintimer stop` or close the tab.
+To stop the timer, use `/pintimer` again or close the tab.
 
 ---
 
